@@ -2,7 +2,7 @@
 
 A website that shows college students what to study for a tech job, and in which order. It is the student side of [BrandPulse](https://thebrandpulse.vercel.app/).
 
-![Home page](docs/home.webp)
+![Home page](docs/home.webp) 
 
 ## What is inside
 
