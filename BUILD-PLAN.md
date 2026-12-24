@@ -41,6 +41,7 @@ How to change topics: `web/content/HOW-TO-EDIT.md`.
 - [ ] Varad, Abhijeet and Atharva check the topics of the skills they know
 - [ ] Try it on a real mid-range Android phone
 - [x] Prices of the Job-Ready Pack (change them in `web/content/pack.ts`)
-- [ ] Domain name and hosting. Some free hosting plans do not allow business use, so check the terms
+- [ ] Connect the repository to Cloudflare (settings are ready in `web/wrangler.jsonc`)
+- [ ] Domain name
 - [ ] All three approve the draft terms and refunds
 - [ ] WhatsApp number, booking link and your photos

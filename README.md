@@ -27,7 +27,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. For the finished version, use `npm run build` and then `npm start`.
+Open http://localhost:3000. For the finished version, use `npm run build` and then `npm start`, which prints its own address.
 
 No keys or accounts are needed.
 
@@ -45,6 +45,7 @@ Next.js, React, TypeScript, Three.js with React Three Fiber, PDF.js and plain CS
 | `web/public/objects` | Still pictures of the 3D objects |
 
 - To change topics, people or prices, read [HOW-TO-EDIT.md](web/content/HOW-TO-EDIT.md).
+- To work on the site together and put changes live, read [CONTRIBUTING.md](CONTRIBUTING.md).
 - For how it works, read [TECHNICAL.md](TECHNICAL.md).
 - For what is done and what comes next, read [BUILD-PLAN.md](BUILD-PLAN.md).
 
