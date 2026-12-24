@@ -10,6 +10,7 @@
 | Study content | Text files in `web/content/skills/` | You can edit topics without knowing code. See `web/content/HOW-TO-EDIT.md` |
 | Progress | Saved in the student's browser (localStorage) | No login or database needed. It does not move to another device |
 | Contact | Email links | No form or server yet |
+| Hosting | Cloudflare Workers, as plain files | The free plan has unlimited page visits, and merging into `main` updates the site. See `CONTRIBUTING.md` |
 
 There is no database, login, payment or tracking today.
 
@@ -53,7 +54,6 @@ The train, coaches and stations are built from the same code shapes as the role 
 | Quick chat | WhatsApp link |
 | Payments | Razorpay payment link first, full checkout later |
 | Login, to keep progress on all devices | Supabase login, only if students ask for it |
-| Hosting | Vercel or similar. Check that the plan allows business use |
 
 ## Run it on your computer
 
