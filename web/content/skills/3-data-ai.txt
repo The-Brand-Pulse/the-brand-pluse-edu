@@ -1,0 +1,342 @@
+## excel | Excel
+why: Almost every office uses Excel, so it is the fastest way to start with real data.
+project: Turn a messy sales sheet into a one-page monthly report.
+link: Microsoft: Excel training | https://support.microsoft.com/en-us/excel
+- Basics: cells and ranges; formats; shortcuts
+- Formulas: SUM, AVERAGE and COUNT; fixed references with $
+- Logic: IF; AND and OR; IFERROR
+- Lookups: XLOOKUP; VLOOKUP; INDEX and MATCH
+- Text and dates: splitting and joining; TRIM; date functions
+- Cleaning: duplicates; blanks; wrong formats
+- Tables: sorting and filtering; structured references
+- PivotTables: grouping; totals and percentages; slicers
+- Charts: choosing the right chart; clear titles
+- Conditional sums: SUMIFS and COUNTIFS
+- Power Query: importing; repeatable cleaning steps
+- Dashboards: layout; key numbers; protecting a sheet
+
+## statistics | Statistics
+why: Statistics tells you whether a pattern in the data is real or only luck.
+project: Compare two groups in a public dataset and explain the result in plain words.
+link: Khan Academy: Statistics and probability | https://www.khanacademy.org/math/statistics-probability
+- Describing data: mean, median and mode; when the mean misleads
+- Spread: range; variance; standard deviation
+- Charts for data: histogram; box plot; scatter plot
+- Probability: simple events; conditional probability; Bayes
+- Distributions: normal; binomial; skew
+- Sampling: sample and population; bias; sample size
+- Confidence intervals: what they mean; reading them
+- Hypothesis tests: null hypothesis; p-value; t-test and chi-square
+- Correlation: strength; why it is not cause
+- Regression: fitting a line; reading the result
+- A/B tests: planning; common mistakes
+
+## power-bi | Power BI
+why: Power BI turns data into dashboards that a whole team can open and filter.
+project: Build a sales dashboard with filters for month, city and product.
+link: Microsoft Learn: Power BI | https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+- Getting started: Desktop and Service; loading a file
+- Power Query: cleaning columns; merging tables; changing types
+- Data model: relationships; star schema; date table
+- Visuals: choosing a visual; tables, bars, lines and cards
+- Filters: slicers; page and report filters; drill-down
+- DAX basics: measures and columns; SUM; CALCULATE
+- DAX for time: year to date; compared with last month
+- Design: layout; colors; fewer visuals
+- Sharing: publishing; workspaces; scheduled refresh
+- Access: row-level security; who sees what
+- Tableau basics: the same ideas in another tool; when a company asks for it
+
+## pandas | NumPy and Pandas
+why: Pandas is Python's spreadsheet: it cleans and studies data too large or messy for Excel.
+project: Clean a public dataset and answer five questions with it.
+link: Pandas: Getting started | https://pandas.pydata.org/docs/getting_started/index.html
+- NumPy arrays: creating; shapes; maths on whole arrays
+- Series and DataFrames: rows and columns; info and describe
+- Loading data: CSV, Excel and SQL
+- Selecting: loc and iloc; filtering rows
+- Cleaning: missing values; duplicates; types
+- New columns: calculations; apply; mapping values
+- Grouping: groupby; several totals at once
+- Joining: merge; concat
+- Reshaping: pivot tables; melt
+- Dates: parsing; resampling by month
+- Plotting: quick charts; Matplotlib and Seaborn
+
+## data-story | Explaining data
+why: A result only matters if other people understand it and act on it.
+project: Present one finding in five slides to a friend who does not work with data.
+link: Storytelling with Data: blog | https://www.storytellingwithdata.com/blog
+- Start with the question: who will read it; what they must decide
+- Choosing a chart: comparing; change over time; parts of a whole
+- Clean charts: removing clutter; direct labels; honest axes
+- Main message: a title that states the result; one idea per chart
+- Structure: situation, finding and next step
+- Numbers in words: rounding; comparing with something familiar
+- Limits: saying what the data cannot show
+- Presenting: speaking without reading; handling questions
+
+## experiments | Experiments
+why: A good experiment shows what really caused a change.
+project: Plan an A/B test for a website button, including the sample size.
+link: Evan Miller: A/B testing tools | https://www.evanmiller.org/ab-testing/
+- A clear question: hypothesis; one main measure
+- Control group: comparing fairly; random groups
+- Sample size: smallest useful change; how long to run
+- Running it: not stopping early; checking the split
+- Reading results: size of the effect; uncertainty
+- When you cannot test: before and after; natural experiments
+- Notebooks: Jupyter; notes others can repeat
+- Ethics: consent; harm; privacy
+
+## maths | Maths for machine learning
+why: You need enough maths to know why a model works and why it fails.
+project: Write linear regression using only NumPy.
+link: Mathematics for Machine Learning (free book) | https://mml-book.github.io/
+- Vectors: length and direction; dot product
+- Matrices: multiplication; transpose; shapes
+- Linear systems: solving; inverse
+- Eigenvalues: the idea; use in PCA
+- Derivatives: slope; chain rule
+- Gradients: many variables; direction of steepest change
+- Gradient descent: learning rate; local minimum
+- Probability: random variables; expected value; Bayes
+- Loss functions: squared error; cross-entropy
+
+## machine-learning | Machine learning
+why: Machine learning finds patterns in past data and uses them to predict something new.
+project: Predict house prices and explain which details matter most.
+link: scikit-learn user guide | https://scikit-learn.org/stable/user_guide.html
+- Types of learning: supervised; unsupervised; when not to use ML
+- Preparing data: train and test split; scaling; categories
+- Linear models: linear regression; logistic regression
+- Trees: decision trees; random forests; gradient boosting
+- Other models: k-nearest neighbors; naive Bayes; SVM
+- Clustering: k-means; choosing the number of groups
+- Reducing columns: PCA; feature selection
+- Measuring: accuracy, precision and recall; RMSE; confusion matrix
+- Overfitting: cross-validation; regularisation
+- Tuning: grid and random search
+- Features: making useful columns; data leakage
+- Pipelines: scikit-learn pipelines; saving a model
+
+## deep-learning | Deep learning
+why: Deep learning powers image, speech and language systems.
+project: Train a model that recognises handwritten digits, then try your own photos.
+link: PyTorch tutorials | https://docs.pytorch.org/tutorials/
+- Neural networks: neurons and layers; activation functions
+- Training: forward pass; backpropagation; optimisers
+- PyTorch basics: tensors; datasets; training loop
+- Better training: dropout; batch normalisation; early stopping
+- Images: convolution; CNNs; image augmentation
+- Text: tokens; embeddings
+- Transformers: attention; encoder and decoder; why they matter
+- Transfer learning: using a trained model; Hugging Face
+- Fine-tuning: when it helps; LoRA and QLoRA
+- Hardware: CPU and GPU; memory; free notebooks
+
+## mlops | Running models in production
+why: A model is useful only when it runs every day and someone notices when it gets worse.
+project: Put a small model behind an API, in a container, with logs.
+link: Made With ML | https://madewithml.com/
+- From notebook to code: project structure; settings; tests
+- Tracking: MLflow; comparing runs; saving models
+- Serving: API with FastAPI; batch and live predictions
+- Packaging: containers; versions
+- CI/CD for models: automatic tests; safe releases
+- Data checks: missing or strange input; schemas
+- Drift: when the world changes; retraining
+- LLMOps: gateways; tracing; prompt versions; cost
+- Monitoring: speed, errors and quality; alerts
+- Governance: records; privacy; who approves
+
+## prompting | Prompting and LLM basics
+why: A language model follows what you write, so clear instructions give answers you can use.
+project: Write a prompt that sorts 20 customer messages, then measure how many it gets right.
+link: Prompt Engineering Guide | https://www.promptingguide.ai/
+- How LLMs work: next-word prediction; training data; limits
+- Tokens and context: counting tokens; context window; cost
+- Settings: temperature; maximum length
+- Clear instructions: role, task and format; saying what to avoid
+- Examples: few-shot prompts; choosing good examples
+- Structured output: JSON; schemas; checking the answer
+- Harder tasks: splitting into steps; giving source text
+- System prompts: fixed rules; tone
+- Calling a model from code: API request; streaming; errors
+- Testing prompts: a set of real cases; comparing versions
+- Wrong answers: invented facts; asking for sources
+
+## rag | RAG: answers from documents
+why: RAG lets AI answer from your own documents instead of guessing.
+project: Build a bot that answers from your college handbook and shows the source.
+link: LangChain documentation | https://docs.langchain.com/
+- The idea: search first, then answer; when to use it
+- Preparing documents: PDFs and web pages; cleaning text
+- Chunking: size and overlap; splitting by heading
+- Embeddings: meaning as numbers; similarity
+- Vector databases: Chroma; pgvector; Qdrant
+- Retrieval: top results; filters; keyword and hybrid search
+- Reranking: improving the order of results
+- Grounded answers: citations; saying "I don't know"
+- Query rewriting: clearer searches; several searches
+- Measuring: right passage found; answer faithful to it
+
+## agents | AI agents
+why: An agent lets a model choose steps and use tools to finish a task.
+project: Build a support agent that looks up an order and asks before giving a refund.
+link: LangGraph documentation | https://docs.langchain.com/oss/python/langgraph/overview
+- Agent loop: think, act and check; when a simple workflow is better
+- Tools: describing a tool; inputs and outputs; tool errors
+- LangChain basics: models, messages and tools; create_agent
+- LangGraph: state; nodes and edges; branches and loops
+- Memory: within a chat; between chats
+- Human approval: pausing; risky actions
+- MCP: servers and clients; sharing tools between apps
+- Several agents: supervisor; handing over work
+- Planning: to-do lists; subagents; working with files
+- Limits: maximum steps; budget; permissions
+
+## evals | Evaluation and safety
+why: Before people trust an AI system, you must show how often it is right and what it refuses.
+project: Write 30 test questions for your bot and report its score before and after a change.
+link: OWASP Top 10 for LLM applications | https://genai.owasp.org/llm-top-10/
+- Test sets: real questions; trusted answers; hard cases
+- Measuring answers: exact checks; a model as judge; people as judges
+- RAG scores: faithfulness; relevance; context quality
+- Tests on every change: running evals in CI
+- Prompt injection: hidden instructions; limiting what tools can do
+- Guardrails: checking input and output; topics to refuse
+- Private data: finding and hiding personal details
+- Tracing: LangSmith or Langfuse; following one request
+- Cost and speed: tokens; caching; smaller models
+
+## automation | Workflow automation
+why: Automation makes your steps run by themselves and calls a person only when needed.
+project: Build an enquiry assistant that sorts emails, saves them and drafts replies.
+link: n8n documentation | https://docs.n8n.io/
+- Finding a good task: repeated work; clear rules; time saved
+- Mapping steps: trigger, actions and result; what can go wrong
+- Triggers: schedules; webhooks; new emails or rows
+- Tools: n8n, Make or Zapier; when to write code
+- Connecting apps: Sheets, Gmail and WhatsApp; logins and permissions
+- Adding AI steps: sorting; extracting; drafting
+- Conditions and loops: branches; working through lists
+- Errors: retries; alerts; avoiding double work
+- Human check: approval before sending or paying
+- Hosting: cloud or your own server; keeping secrets safe
+- Handover: documentation; measuring time saved
+
+## data-modelling | Data modelling
+why: Good table design makes reports fast and stops numbers from disagreeing.
+project: Design a star schema for an online shop.
+link: dbt: Best practices | https://docs.getdbt.com/best-practices
+- Business questions: what people need to know; one row means what?
+- Keys: primary and foreign; surrogate keys
+- Normal forms: removing repetition; when to stop
+- Star schema: facts; dimensions
+- History: slowly changing dimensions
+- Warehouse layers: raw, cleaned and ready to use
+- dbt: models; tests; documentation
+- Data quality: unique and not empty; owners
+
+## pipelines | Data pipelines
+why: A pipeline moves data from where it is created to where it is used, every day.
+project: Load a public API into a database each day and send an alert if it fails.
+link: Apache Airflow documentation | https://airflow.apache.org/docs/
+- ETL and ELT: extract, transform and load; which order
+- Batch and stream: daily jobs; live events
+- Sources: files, APIs and databases; only new rows
+- Airflow: DAGs; tasks; schedules
+- Safe repeats: running twice without double data; backfills
+- Failures: retries; alerts; logs
+- Testing: checking counts; checking types
+- Kafka basics: topics; producers and consumers
+
+## spark | Big data with Spark
+why: Spark splits work across many computers when data is too big for one.
+project: Summarise a dataset of several million rows with PySpark.
+link: Apache Spark documentation | https://spark.apache.org/docs/latest/
+- When you need it: size; cost; simpler choices first
+- How it works: driver and executors; partitions
+- DataFrames: loading; selecting; filtering
+- Lazy execution: transformations and actions; plans
+- Joins and groups: shuffles; uneven data
+- Spark SQL: queries on DataFrames
+- File formats: CSV and Parquet; partition folders
+- Speed: caching; fewer shuffles
+- Databricks basics: notebooks; clusters
+
+## cloud-data | Cloud data storage
+why: Companies keep data in cloud warehouses and lakes so that everyone uses one source.
+project: Load data into a cloud warehouse on a free tier and connect a dashboard.
+link: BigQuery documentation | https://docs.cloud.google.com/bigquery/docs
+- Object storage: buckets; folders; access
+- Warehouses: BigQuery, Snowflake and Redshift; how they differ
+- Data lakes: raw files; lakehouse tables such as Delta and Iceberg
+- Loading: batch; streaming
+- Partitions and clustering: scanning less data
+- Cost: pay per query; limits and alerts
+- Access: roles; hiding private columns
+- Catalogue: finding data; owners and descriptions
+
+## fine-tuning | Open models and fine-tuning
+why: Sometimes a prompt is not enough. Fine-tuning teaches an open model your format, tone or task.
+project: Fine-tune a small open model on 200 examples and compare it with a good prompt.
+link: Hugging Face: LLM course | https://huggingface.co/learn/llm-course/chapter1/1
+- Open and closed models: weights; licenses; when each one fits
+- Choosing a method: prompt, RAG or fine-tuning; cost of each
+- Hugging Face: models; datasets; running a model
+- Tokenizers: tokens; chat templates; length limits
+- Preparing examples: clean pairs; train and test split; private data
+- LoRA: small added weights; why it needs less memory
+- Quantization: 8-bit and 4-bit; speed against quality
+- Training run: learning rate; epochs; watching the loss
+- Checking the result: test set; comparing with the base model; what it forgot
+- Sharing and using: saving; model card; loading in an app
+
+## model-serving | Serving models
+why: A trained model helps nobody until an app can call it quickly, safely and at a fair cost.
+project: Serve a small open model behind an API and measure its speed with 1, 5 and 20 users.
+link: vLLM documentation | https://docs.vllm.ai/
+- Ways to serve: batch jobs; live API; on the device
+- Model API: request and response; streaming; time limits
+- Serving tools: vLLM; NVIDIA Triton; when a simple FastAPI app is enough
+- Speed: first token time; tokens per second; slowest requests
+- Batching: grouping requests; waiting time against cost
+- Caching: repeated questions; prompt cache
+- Smaller models: quantization; choosing a model size
+- Scaling: more copies; queues; slow first start
+- Safe releases: model versions; sending a little traffic first; going back
+- Cost: price per request; idle machines; limits for each user
+
+## gpu | GPUs for AI
+why: AI models run on GPUs, which are fast and expensive. Knowing how they work saves time and money.
+project: Run the same model on a CPU and a free cloud GPU, then compare time and memory.
+link: PyTorch: tutorials | https://docs.pytorch.org/tutorials/
+- CPU and GPU: few strong workers against many small ones; which work fits a GPU
+- Memory: what fills it; model size and batch size; out-of-memory errors
+- Drivers and CUDA: matching versions; checking that the GPU is seen
+- Reading usage: nvidia-smi; busy and idle time; temperature
+- Number formats: 32-bit, 16-bit and 8-bit; accuracy against speed
+- Slow data: when the GPU waits for files; loading in parallel
+- GPUs in containers: Docker with a GPU; ready images
+- Many GPUs: splitting data; splitting the model
+- Sharing a cluster: job queues; limits; Kubernetes and Slurm
+- Renting: cloud types; cheaper interruptible machines; switching them off
+
+## databricks | Databricks
+why: Many large companies keep data engineering, analytics and machine learning together in Databricks.
+project: Load a public CSV, clean it into three layers and show the result in one dashboard.
+link: Databricks: getting started | https://docs.databricks.com/aws/en/getting-started/
+- The idea: a lakehouse; files and tables in one place
+- Workspace: notebooks; folders; running SQL and Python together
+- Compute: clusters; serverless; stopping them to save money
+- Delta tables: safe updates; history; going back to an older version
+- Loading data: files; tables; loading only what is new
+- Bronze, silver and gold: raw, clean and ready layers
+- Spark in Databricks: DataFrames; spotting slow steps
+- SQL and dashboards: warehouses; charts; sharing
+- Jobs: schedules; order of tasks; alerts when one fails
+- Unity Catalog: who can see which data; where data came from
+- Machine learning: MLflow; experiments; model registry
+- Working as a team: Git folders; development and production

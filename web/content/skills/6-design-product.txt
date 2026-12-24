@@ -1,0 +1,176 @@
+## user-research | User research
+why: Research shows what people really need, which is often not what they first say.
+project: Interview five students about finding internships and write three insights.
+link: Nielsen Norman Group: articles | https://www.nngroup.com/articles/
+- Research questions: what you must learn; what you already know
+- Interviews: open questions; listening; not leading
+- Watching people: real tasks; notes
+- Surveys: short; neutral questions; who answered
+- Competitors: comparing products; gaps
+- Finding patterns: grouping notes; insights
+- Personas: based on real people; when they help
+- Journey maps: steps; feelings; problems
+- Ethics: consent; privacy; recording
+
+## ux-flows | User flows
+why: A flow is the path a person takes to finish a task. Shorter and clearer is better.
+project: Draw the flow of booking a train ticket and remove three steps.
+link: Laws of UX | https://lawsofux.com/
+- Problem statement: who; what; why
+- User stories: need and benefit
+- Task flows: start, steps and end; decisions
+- Site structure: menus; card sorting
+- Navigation: where am I; where can I go
+- Fewer steps: good defaults; asking later
+- Error paths: what happens when it fails
+- Words in the interface: buttons; hints; errors
+
+## wireframes | Wireframes and prototypes
+why: Simple sketches let you test an idea before you spend days on details.
+project: Sketch three versions of one screen and choose with real feedback.
+link: Google: Design sprint kit | https://designsprintkit.withgoogle.com/
+- Paper sketches: fast; many ideas
+- Wireframes: boxes and labels; real text
+- Layout: order of importance; grouping
+- Small screens first: phone, then desktop
+- Clickable prototypes: linking screens
+- Detail levels: rough or exact; when to use each
+- Feedback: asking good questions
+- Handing over: notes for developers
+
+## visual-design | Visual design
+why: Color, type and spacing tell people what matters and whether to trust you.
+project: Redesign a college notice so it is understood in five seconds.
+link: Refactoring UI: articles | https://refactoringui.com/
+- Hierarchy: size, weight and color; one main thing
+- Type: choosing fonts; sizes; line length
+- Color: a small palette; contrast; meaning
+- Spacing: a spacing scale; white space
+- Grids: columns; alignment
+- Images and icons: one style; quality
+- Looking closely: collecting references; saying why they work
+- Consistency: same thing, same look
+- Accessible color: contrast; not by color alone
+
+## figma | Figma
+why: Figma is where most design teams draw, test and share their screens.
+project: Rebuild one screen of a well-known app exactly.
+link: Figma: Learn design | https://help.figma.com/
+- Basics: frames; shapes; text
+- Auto layout: spacing; padding; resizing
+- Constraints: adapting to screen size
+- Styles: color, text and effects
+- Components: variants; properties
+- Variables: colors and sizes; light and dark mode
+- Prototypes: links; transitions
+- Working together: comments; versions; libraries
+- Dev Mode: measurements; exporting
+
+## design-systems | Design systems
+why: A design system is a shared set of parts that keeps a large product consistent.
+project: Build a small kit with buttons, inputs and cards, including all states.
+link: Material Design 3: Foundations | https://m3.material.io/foundations
+- Why teams need one: speed; consistency
+- Tokens: names for color, space and type
+- Core parts: buttons, inputs, cards and dialogs
+- States: hover, focus, disabled, loading and error
+- Documentation: when to use; when not
+- Accessibility: built into each part
+- Working with code: matching names; Storybook
+- Keeping it alive: owners; versions; requests
+
+## usability-testing | Usability testing
+why: Watching five people use your design shows more than a week of discussion.
+project: Test one prototype with five people and fix the top three problems.
+link: Nielsen Norman Group: Usability testing 101 | https://www.nngroup.com/articles/usability-testing-101/
+- Test plan: goals; tasks; people
+- Writing tasks: realistic; without giving the answer
+- Running a session: thinking aloud; staying quiet
+- Remote tests: tools; recording with consent
+- Notes: what happened, not opinions
+- Sorting problems: how serious; how often
+- Measures: success; time; errors
+- Sharing results: short clips; clear next steps
+- Case study: problem, process and result for your portfolio
+
+## product-research | Product discovery
+why: Before building, a product person checks that the problem is real and worth solving.
+project: Talk to five people about one daily problem and write a one-page summary.
+link: SVPG: articles | https://www.svpg.com/articles/
+- Problem first: who has it; how often; how bad
+- Customer talks: past behaviour; no selling
+- Market: size; competitors; other solutions
+- Data: usage; support messages; reviews
+- Assumptions: listing them; riskiest first
+- Small tests: landing page; prototype; doing it by hand
+- Problem statement: one clear sentence
+- Deciding: go on, change or stop
+
+## product-strategy | Product strategy
+why: Strategy explains where the product is going and what it will not do.
+project: Write a one-page strategy for an app you use every day.
+link: Roman Pichler: blog | https://www.romanpichler.com/blog/
+- Vision: the change you want; for whom
+- Goals: results, not features; OKRs
+- Target group: choosing; saying no
+- Value: why people choose you
+- Business basics: revenue; cost; pricing
+- Roadmap: now, next and later; themes
+- Trade-offs: time, quality and scope
+- Launch: message; channels; support
+
+## prioritising | Priorities and requirements
+why: There is always more to build than time, so choosing well is the job.
+project: Rank ten feature ideas and explain your top three.
+link: Intercom: RICE scoring | https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
+- Backlog: collecting ideas; cleaning up
+- Scoring: RICE; impact and effort
+- MoSCoW: must, should, could and won't
+- User stories: need; acceptance criteria
+- PRD: problem, goal, scope and open questions
+- Smallest version: MVP; what to leave out
+- Details: edge cases; error states
+- Saying no: kindly; with a reason
+
+## agile | Agile and Scrum
+why: Agile teams work in short steps, so they learn early and change direction cheaply.
+project: Run a two-week sprint on a personal project with a board.
+link: The Scrum Guide | https://scrumguides.org/scrum-guide.html
+- Agile ideas: the manifesto; short steps
+- Scrum roles: product owner; Scrum Master; developers
+- Events: planning; daily; review; retrospective
+- Backlog and board: ready; in progress; done
+- Estimating: story points; why it is hard
+- Kanban: limits; flow
+- Removing blockers: asking early; following up
+- Retrospectives: honest talk; one improvement
+- Tools: Jira; Trello; Notion
+- Measures: velocity; cycle time; using them fairly
+
+## product-metrics | Product metrics
+why: Numbers show whether people use what you built and come back.
+project: Choose five measures for a food delivery app and explain each one.
+link: Amplitude: blog | https://amplitude.com/blog
+- One main number: north star; supporting measures
+- Funnels: steps; where people leave
+- Retention: coming back; cohorts
+- Activation: the first useful moment
+- Money: revenue per user; cost to get a user
+- Tracking plan: events; names; consent
+- A/B tests: one change; enough users
+- SQL for product people: simple questions to the data
+- Misleading numbers: vanity metrics; wrong causes
+
+## stakeholders | Communication and leadership
+why: Product people lead without being the boss, so trust and clear words matter.
+project: Write a weekly update that a busy person can read in one minute.
+link: Atlassian: Team Playbook | https://www.atlassian.com/team-playbook
+- Knowing your people: who decides; who is affected
+- Updates: status; risk; next step
+- Meetings: purpose; decisions; notes
+- Working with developers: explaining why; respecting estimates
+- Working with designers: problems, not solutions
+- Conflict: listening; shared goals
+- Presenting: a clear story; short slides
+- Writing: simple words; one page
+- Interviews: product cases; your own examples

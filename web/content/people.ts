@@ -1,0 +1,7 @@
+/** From the team section of the main BrandPulse site. Add `photo: '/people/varad.webp'` to show a photo instead of the initial. */
+export type Person = { name: string; role: string; about: string; teaches: string; photo?: string; links: [string, string][] };
+export const people: Person[] = [
+  { name: 'Varad', role: 'AI and ML engineer', about: 'B.Tech in AI and ML from GHRCEM Pune, with more than 15 projects in language AI, computer vision and web apps.', teaches: 'AI, Python, Git and automation', links: [['Portfolio', 'https://varadpendkar.vercel.app/'], ['GitHub', 'https://github.com/Varadpendkar'], ['LinkedIn', 'https://linkedin.com/in/varad-pendkar-0b4974253']] },
+  { name: 'Abhijeet', role: 'Business and technology', about: 'Worked at EY, on technology consulting for the Government of Maharashtra, and at Bajaj Finance. Turns business problems into clear requirements and working software.', teaches: 'industry knowledge, leadership, Databricks, cloud architecture, CRM, product and Scrum, QA test automation and DevOps', links: [['Portfolio', 'https://abhijeet-warale.vercel.app'], ['GitHub', 'https://github.com/abhijeet2028']] },
+  { name: 'Atharva', role: 'Data science and automation', about: 'Former data science intern at NullClass. Led a college coding club of more than 40 members.', teaches: 'Excel, SQL and Power BI', links: [['Portfolio', 'https://atharvakulkarniport.netlify.app/'], ['GitHub', 'https://github.com/Atharva-Kulkarni-694'], ['LinkedIn', 'https://linkedin.com/in/atharva-kulkarni-049750271/']] },
+];

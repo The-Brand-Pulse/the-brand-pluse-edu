@@ -1,0 +1,220 @@
+## cicd | CI/CD
+why: CI/CD tests and releases software automatically, so shipping becomes a normal, safe step.
+project: Make every push to GitHub run tests and update a live site.
+link: GitHub Actions documentation | https://docs.github.com/en/actions
+- The idea: small changes; fast feedback
+- GitHub Actions: workflows; jobs; steps
+- Running tests: failing early; reports
+- Building: artifacts; container images
+- Secrets: storing keys; least access
+- Environments: test, staging and live; approvals
+- Release styles: rolling; blue-green; canary
+- Going back: rollback; feature flags
+- Speed: caching; parallel jobs
+- Other tools: GitLab CI; Jenkins
+
+## kubernetes | Kubernetes
+why: Kubernetes keeps many containers running, replaces broken ones and adds more when busy.
+project: Run an app with three copies and update it without downtime.
+link: Kubernetes: Learn the basics | https://kubernetes.io/docs/tutorials/kubernetes-basics/
+- When you need it: benefits; cost; simpler choices
+- Cluster: nodes; control plane
+- Pods: smallest unit; life and death of a pod
+- Deployments: copies; updates; rollback
+- Services: stable address; load sharing
+- Ingress: traffic from outside; HTTPS
+- Settings and secrets: ConfigMaps; Secrets
+- Storage: volumes; claims
+- Health checks: ready and alive
+- Scaling: CPU and memory limits; autoscaling
+- Helm: packaging; values
+- Fixing problems: describe; logs; events
+
+## monitoring | Monitoring and reliability
+why: You cannot fix what you cannot see. Monitoring shows trouble before users call.
+project: Build a dashboard for your app and an alert that reaches your phone.
+link: Google: Site Reliability Engineering (free book) | https://sre.google/books/
+- Metrics: speed, traffic, errors and load
+- Logs: structured logs; searching
+- Traces: following one request
+- Prometheus and Grafana: collecting; dashboards
+- Alerts: useful alerts; avoiding noise
+- Targets: SLI, SLO and error budget
+- Incidents: roles; clear updates; first steps
+- Reviews without blame: causes; follow-up actions
+- Capacity: load tests; planning for growth
+- Backups: testing a restore; disaster plans
+
+## cloud-core | Cloud platforms
+why: Cloud platforms rent out computers, storage and networks by the hour.
+project: Host a small website on a cloud free tier and set a budget alert first.
+link: AWS Skill Builder | https://skillbuilder.aws/
+- Cloud ideas: regions; shared responsibility; pay for use
+- Account safety: second factor; budget alert
+- Compute: virtual servers; serverless functions
+- Storage: object, disk and file storage
+- Databases: managed SQL; NoSQL
+- Networks: virtual networks; subnets; gateways
+- Access: users, roles and policies
+- Scaling: load balancer; autoscaling groups
+- Azure and Google Cloud: matching names of services
+- Certificates: which entry exam fits you
+
+## cloud-security | Cloud security
+why: Most cloud leaks come from wrong settings, so learn to lock the doors first.
+project: Check a test account against a security checklist and fix what fails.
+link: AWS: Security best practices | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html
+- Least access: roles instead of keys; reviewing rights
+- Private networks: what may be public; security groups
+- Encryption: stored data; data on the move; key management
+- Public storage: checking buckets; blocking public access
+- Secrets: secret managers; changing keys
+- Logs: who did what; keeping records
+- Finding mistakes: security scanners; alerts
+- Compliance basics: ISO 27001; SOC 2; India's DPDP Act
+
+## cloud-cost | Reliability and cost
+why: A good architect keeps a system running and keeps its bill reasonable.
+project: Estimate the monthly cost of a small shop and cut it by a third.
+link: AWS Well-Architected | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+- Several zones: surviving a failure
+- Backups and recovery: how much loss; how much time
+- Drawing a design: clear diagrams; explaining choices
+- Estimating: price calculators; hidden costs such as data transfer
+- Right size: smaller machines; switching off at night
+- Discounts: reserved and spot
+- Caching and CDN: faster and cheaper
+- Reviews: the well-architected questions
+- Moving to cloud: moving as is; rebuilding
+
+## web-security | Web security
+why: Most attacks arrive through websites, so learn how they work and how to stop them.
+project: Solve ten labs in PortSwigger's free academy and write down each fix.
+link: PortSwigger Web Security Academy | https://portswigger.net/web-security
+- How the web works: requests; cookies; sessions
+- OWASP Top 10: the most common risks
+- Injection: SQL injection; safe queries
+- XSS: stored and reflected; escaping output
+- Broken access: changing an id; checking on the server
+- Login attacks: weak passwords; second factor
+- CSRF and SSRF: tricked browsers; tricked servers
+- File uploads: dangerous files; limits
+- Secure headers: HTTPS; content security policy
+- Reviewing code: spotting unsafe patterns
+
+## security-testing | Security testing
+why: Ethical testers look for weak points before criminals do, always with written permission.
+project: Test a practice machine and write a clear report.
+link: TryHackMe | https://tryhackme.com/
+- Law and permission: written scope; India's IT Act; what you must never do
+- Your lab: practice machines; keeping it separate
+- Collecting information: public sources; mapping a target in scope
+- Scanning: Nmap; reading results
+- Finding weaknesses: known vulnerabilities; CVE and CVSS
+- Web testing: Burp Suite; testing by hand
+- Showing impact safely: proof without damage
+- Reports: risk; steps; how to fix
+- Next steps: bug bounty rules; certificates
+
+## security-monitoring | Detection and response
+why: Some attacks get through. This part is about noticing quickly and acting calmly.
+project: Study a sample log file, find the attack and write a timeline.
+link: Splunk free training | https://www.splunk.com/en_us/training/free-courses/overview.html
+- Common attacks: phishing; malware; ransomware
+- Logs: Windows, Linux and web server logs
+- SIEM: collecting logs; searching; rules
+- Alerts: real or false; what to check first
+- MITRE ATT&CK: naming what attackers do
+- Response steps: contain, remove and recover
+- Evidence: keeping records; timelines
+- Threat information: indicators; sharing
+- Helping people: training staff; clear reporting
+
+## cryptography | Cryptography
+why: Cryptography keeps messages private and proves that nobody changed them.
+project: Encrypt and decrypt a file with a trusted Python library.
+link: Crypto 101 (free book) | https://www.crypto101.io/
+- Goals: secrecy; integrity; identity
+- Hashing: SHA-256; password hashing with a salt
+- One key: symmetric encryption; AES
+- Two keys: public and private; RSA and elliptic curves
+- Signatures: proving who sent it
+- Certificates: TLS; certificate authorities
+- Keys: creating; storing; changing
+- Golden rule: use trusted libraries; never invent your own
+- What comes next: post-quantum basics
+
+## testing-basics | Testing basics
+why: A tester thinks about what could go wrong before the user finds out.
+project: Test a public app and write ten clear bug reports.
+link: ISTQB Foundation Level | https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/
+- Why test: cost of bugs; what quality means
+- Levels: unit, integration, system and acceptance
+- Types: smoke; regression; exploratory
+- Test cases: steps; expected result; test data
+- Choosing cases: boundary values; groups of similar input
+- Bug reports: steps to repeat; evidence; how serious
+- Bug life: new, fixed, checked and closed; Jira
+- Test plan: scope; risk; time
+- Agile testing: working inside a sprint
+- Phone and browser testing: devices; network; screen sizes
+
+## api-testing | API testing
+why: Testing the API finds problems earlier and faster than clicking through screens.
+project: Test a free public API with Postman, including wrong inputs.
+link: Postman Learning Center | https://learning.postman.com/
+- HTTP review: methods; status codes; headers
+- Postman: requests; collections; variables
+- Checks: status; body; response time
+- Wrong input: missing fields; wrong types; too long
+- Login: tokens; users without permission
+- Chains: using one answer in the next request
+- Schemas: checking the shape of a response
+- Automation: running collections in CI; tests in Python
+- Fake services: mocks; when to use them
+
+## browser-testing | Browser automation
+why: Scripts can click through a website at night, so people can test the hard parts.
+project: Automate login, search and checkout on a practice shop.
+link: Playwright documentation | https://playwright.dev/docs/intro
+- What to automate: repeated and important paths; what to leave manual
+- Playwright: installing; first test; recording
+- Finding elements: by role and label; stable selectors
+- Actions and checks: click, fill and expect
+- Waiting: why fixed waits fail; automatic waiting
+- Test data: a fresh start for each test
+- Page objects: less repeated code
+- Reports: screenshots; traces; video
+- Running in CI: every push; several browsers
+- Unreliable tests: finding the reason; fixing
+- Selenium: when a company uses it
+
+## load-testing | Performance testing
+why: An app that works for one person may break with a thousand.
+project: Load-test your own API and find the number of users where it slows down.
+link: Grafana k6 documentation | https://grafana.com/docs/k6/latest/
+- Goals: how many users; how fast
+- Test types: load; stress; spike; long runs
+- k6 or JMeter: first script; virtual users
+- Realistic behaviour: pauses; mixed actions
+- Reading results: average and p95; errors
+- Finding the cause: CPU, memory and database
+- Permission: only test systems you own or may test
+- Reports: before and after; clear advice
+
+## cloud-architecture | Cloud architecture
+why: An architect chooses how the parts of a system fit together, so it stays online, safe and affordable.
+project: Draw the design of a ticket booking app for 10,000 users. Explain every part and one cheaper choice.
+link: AWS: Well-Architected | https://aws.amazon.com/architecture/well-architected/
+- Requirements: users; speed; budget; how much downtime is acceptable
+- Diagrams: boxes and arrows; showing how data moves
+- Compute choices: virtual machines; containers; serverless
+- Storage choices: files; SQL and NoSQL databases; cache
+- Network design: public and private parts; load balancer; CDN
+- Staying online: two zones; health checks; no single weak point
+- Growing: more machines or bigger machines; queues between parts
+- Monolith and microservices: benefits; costs; starting simple
+- Security by design: least access; encryption; secrets
+- Backup and recovery: how much data you can lose; how fast you return; testing the backup
+- Cost: estimating before building; tags; switching off unused parts
+- Writing decisions: options; choice; reason

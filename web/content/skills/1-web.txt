@@ -1,0 +1,146 @@
+## html | HTML
+why: HTML gives a page its structure: headings, text, links, images and forms.
+project: Build a one-page profile with a photo, a list of skills and a contact form.
+link: MDN: Learn HTML | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+- Page structure: doctype, html, head and body; title and meta tags; how a browser reads a page
+- Text: headings in the right order; paragraphs; bold, emphasis and quotes
+- Links: absolute and relative addresses; links inside a page; opening email and phone links
+- Images: src and alt text; width and height; picture formats
+- Lists: ordered lists; unordered lists; lists inside lists
+- Tables: rows, headers and cells; captions; when not to use a table
+- Semantic tags: header, nav, main, section and footer; why they help search and screen readers
+- Forms: inputs, labels and buttons; input types; required fields and built-in checks
+- Audio, video and embeds: video and audio tags; captions; iframes
+- Accessibility basics: keyboard use; labels; good alt text
+
+## css | CSS
+why: CSS controls how a page looks: color, spacing, layout and movement.
+project: Copy the layout of a page you like, then make it work on a phone.
+link: MDN: Learn CSS | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+- Selectors: element, class and id; combining selectors; hover and focus states
+- Cascade: which rule wins; specificity; inheritance
+- Box model: margin, border and padding; box-sizing; width and height
+- Colors and backgrounds: hex and rgb; gradients; contrast
+- Text and fonts: font size and line height; web fonts; units such as rem
+- Display and position: block, inline and none; relative, absolute, fixed and sticky
+- Flexbox: rows and columns; aligning items; wrapping and gaps
+- Grid: columns and rows; areas; auto-fit layouts
+- Responsive design: mobile-first styles; media queries; flexible images
+- CSS variables: naming values; themes; dark mode
+- Transitions and animation: transition; keyframes; reduced motion
+
+## javascript | JavaScript
+why: JavaScript makes pages react: it handles clicks, loads data and updates the screen.
+project: Build a to-do list that still has its tasks after a refresh.
+link: The Modern JavaScript Tutorial | https://javascript.info/
+- Syntax: statements; comments; running code in the console
+- Variables: let and const; naming; scope
+- Data types: strings, numbers and booleans; null and undefined; checking a type
+- Operators: maths; comparison with ===; and, or, not
+- Conditions: if and else; switch; the short ? : form
+- Loops: for; while; for...of
+- Functions: parameters and return; arrow functions; default values
+- Arrays: adding and removing; map, filter and find; sorting
+- Objects: keys and values; methods; destructuring and spread
+- DOM: finding elements; changing text and classes; creating elements
+- Events: click and input; the event object; form submit
+- Async code: promises; async and await; handling errors
+- Fetch and JSON: requesting data; reading JSON; loading and error states
+- Modules: import and export; npm packages
+- Browser storage: localStorage; what not to store there
+- Debugging: reading errors; breakpoints; the network tab
+
+## typescript | TypeScript
+why: TypeScript is JavaScript with types, so your editor finds many mistakes before users do.
+project: Convert your to-do list from JavaScript to TypeScript.
+link: TypeScript Handbook | https://www.typescriptlang.org/docs/handbook/intro.html
+- Why types: what TypeScript checks; compiling to JavaScript; tsconfig
+- Basic types: string, number and boolean; arrays; any and unknown
+- Functions: typing parameters; return types; optional parameters
+- Objects: type and interface; optional and readonly fields
+- Unions: one of several types; narrowing with checks; literal types
+- Generics: reusable functions; typed lists; simple limits
+- Types in React: props; state; events
+- Working with packages: type packages; typing API data
+
+## react | React
+why: React builds a screen from small reusable pieces called components.
+project: Build a movie search app that uses a free public API.
+link: React: Learn | https://react.dev/learn
+- Components: writing a component; JSX; splitting a page into parts
+- Props: passing data down; children; default values
+- State: useState; updating objects and lists; where state should live
+- Events: clicks and forms; controlled inputs
+- Lists and conditions: map and keys; showing and hiding parts
+- Effects: useEffect; cleaning up; when you do not need it
+- Fetching data: loading, error and empty states; avoiding double requests
+- Custom hooks: moving logic out of components; rules of hooks
+- Context: sharing data without passing props; when to use it
+- Routing: pages and links; route parameters
+- Next.js basics: file-based pages; server and client components; building for launch
+
+## web-quality | Testing and speed
+why: A page that is slow or broken loses visitors. This part proves that yours works.
+project: Test one of your own sites on a phone and fix its three biggest problems.
+link: web.dev: Learn Performance | https://web.dev/learn/performance
+- Browser checks: different browsers; real phones; slow connections
+- Loading speed: Lighthouse; LCP, INP and CLS; finding the slowest file
+- Images and fonts: right size; modern formats; lazy loading
+- JavaScript weight: bundle size; loading code later
+- Accessibility checks: keyboard test; contrast; screen reader basics
+- Unit tests: testing a function; Vitest or Jest
+- Page tests: Playwright; testing a full user task
+- SEO basics: titles and descriptions; headings; sitemap
+
+## nodejs | Node.js
+why: Node.js runs JavaScript on a server, so one language covers both sides of a website.
+project: Build a notes API with create, read, update and delete.
+link: Node.js: Learn | https://nodejs.org/en/learn
+- Setup: installing Node; npm; package.json scripts
+- Files and paths: reading and writing files; working with folders
+- Modules: import and export; built-in modules; packages
+- HTTP server: requests and responses; status codes
+- Express: routes; middleware; route parameters
+- Working with a database: connecting; safe queries; migrations
+- Validation: checking input; clear error messages
+- Errors and logs: catching errors; useful logs
+- Environment variables: secrets; settings for each environment
+- Testing: testing routes; test data
+
+## auth | Login and security
+why: This part decides who may enter and what they may do, and keeps passwords safe.
+project: Add sign-up, login and logout to your notes API.
+link: OWASP Cheat Sheets | https://cheatsheetseries.owasp.org/
+- Login and permission: who you are; what you may do; the difference
+- Passwords: hashing; why plain text is dangerous; password reset
+- Sessions and cookies: how sessions work; safe cookie settings; logout
+- Tokens: JWT; expiry; where to keep them
+- Login with Google: how OAuth works; using a trusted library
+- Roles: user and admin; checking on the server
+- Common attacks: SQL injection; XSS; CSRF
+- Rate limits: stopping repeated attempts; lockouts
+- Secrets: environment variables; never putting keys in Git
+
+## caching | Caching and queues
+why: Caching remembers answers and queues move slow work aside, so the server stays fast.
+project: Cache a slow API route and measure the time before and after.
+link: Redis: Get started | https://redis.io/docs/latest/get-started/
+- Why cache: slow and repeated work; what is safe to cache
+- HTTP caching: cache headers; browser and CDN caches
+- Redis basics: keys and values; expiry
+- Clearing a cache: old data; choosing an expiry time
+- Queues: background jobs; retries; failed jobs
+- Database speed: indexes; finding slow queries
+- Scaling: more servers; load balancers; keeping servers stateless
+
+## deployment | Deployment
+why: Deployment puts your project on the internet, where people can use it.
+project: Put a full project online with its own address and automatic updates.
+link: Vercel: Getting started | https://vercel.com/docs/getting-started-with-vercel
+- Build: development and production; build commands; reading build errors
+- Hosting choices: static hosting; app platforms; your own server
+- Domains: DNS records; connecting a domain; HTTPS
+- Environment settings: secrets in hosting; test and live settings
+- Hosted database: connecting safely; backups
+- Automatic deploys: deploying from Git; preview links; going back to an old version
+- Watching the site: uptime; error reports; logs

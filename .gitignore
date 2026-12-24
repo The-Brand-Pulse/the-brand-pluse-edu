@@ -1,0 +1,15 @@
+# Private working folders, not part of the website
+/Skill Creation/
+/videos/
+/.claude/
+
+# Secrets
+.env*
+*.pem
+
+# Made by tools
+node_modules/
+.next/
+*.tsbuildinfo
+*.log
+.DS_Store

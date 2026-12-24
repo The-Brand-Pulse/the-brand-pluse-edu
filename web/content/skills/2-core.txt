@@ -1,0 +1,142 @@
+## python | Python
+why: Python is easy to read and used in data, AI, testing, security and automation.
+project: Write a script that reads a CSV of expenses and prints the total for each month.
+link: Official Python tutorial | https://docs.python.org/3/tutorial/
+- Setup: installing Python; running a file; using an editor
+- Syntax: indentation; statements; comments
+- Output and input: print; f-strings; reading what the user types
+- Variables: naming rules; assigning values; changing values
+- Data types: str, int, float and bool; None; type()
+- Numbers and casting: whole and decimal numbers; int(), float() and str(); rounding
+- Strings: slicing; common methods; joining and splitting
+- Booleans and operators: comparison; and, or, not; in
+- Lists: adding and removing; indexing; sorting
+- Tuples: values that do not change; unpacking
+- Sets: unique values; union and intersection
+- Dictionaries: keys and values; get(); looping over items
+- If and else: conditions; elif; nested checks
+- Match: matching values; when it is clearer than if
+- While loops: repeating; break and continue
+- For loops: range; looping over lists; enumerate and zip
+- Functions: parameters and return; default values; scope
+- Lambda and comprehensions: short functions; list comprehensions
+- Modules: import; the standard library; making your own module
+- Packages: pip; virtual environments; requirements files
+- Files: reading and writing; with; CSV files
+- JSON: loading and saving; nested data
+- Dates: today; formatting; differences between dates
+- Errors: try and except; reading a traceback; raising errors
+- Classes: objects; __init__; methods; inheritance
+- Type hints: hints for functions; dataclasses
+- Regular expressions: searching text; common patterns
+- Testing: assert; pytest; edge cases
+- Async basics: async and await; when it helps
+
+## sql | SQL
+why: Most business data sits in tables, and SQL is how you ask those tables a question.
+project: Answer ten questions about a sample shop database.
+link: SQLBolt lessons | https://sqlbolt.com/
+- Tables: rows and columns; data types; primary keys
+- SELECT: choosing columns; renaming with AS; DISTINCT
+- WHERE: comparing; AND and OR; LIKE, IN and BETWEEN
+- Sorting and limits: ORDER BY; LIMIT
+- NULL: missing values; IS NULL; COALESCE
+- Aggregates: COUNT, SUM, AVG, MIN and MAX
+- GROUP BY: totals per group; HAVING
+- Joins: INNER and LEFT; joining on keys; duplicate rows
+- Subqueries: a query inside a query; EXISTS
+- CASE: conditions inside a query; making labels
+- CTEs: WITH; splitting a long query into steps
+- Window functions: ROW_NUMBER and RANK; running totals; LAG and LEAD
+- Dates: grouping by month; differences between dates
+- Changing data: INSERT, UPDATE and DELETE; transactions
+- Table design: foreign keys; constraints; normal forms
+- Speed: indexes; reading a query plan
+
+## git | Git and GitHub
+why: Git saves every version of your work, and GitHub lets a team share and review it.
+project: Put a project on GitHub with a clear README and a merged pull request.
+link: Pro Git book | https://git-scm.com/book/en/v2
+- Setup: installing Git; name and email; creating a repository
+- Saving work: status, add and commit; clear messages
+- History: log; diff; looking at an old version
+- Branches: creating and switching; merging
+- Remotes: clone, push and pull; GitHub repositories
+- Pull requests: opening one; review comments; merging
+- Conflicts: why they happen; fixing them calmly
+- Undoing: restore, revert and reset; which one is safe
+- Ignoring files: .gitignore; keeping secrets out
+- README: what the project does; how to run it; screenshots
+
+## apis | APIs
+why: An API is how one program asks another for something, such as payments, weather or AI.
+project: Fetch live data from a public API and save it to a file every hour.
+link: MDN: HTTP | https://developer.mozilla.org/en-US/docs/Web/HTTP
+- HTTP: requests and responses; headers and body; how a URL is built
+- Methods: GET, POST, PUT, PATCH and DELETE; when to use each
+- Status codes: 200s, 400s and 500s; what to do for each
+- JSON: objects and lists; reading nested values
+- Testing an API: Postman or curl; reading documentation
+- Keys and login: API keys; bearer tokens; keeping them secret
+- Calling from code: requests in Python; timeouts and retries
+- Building an API: FastAPI or Express; routes; checking input
+- Pages and limits: pagination; rate limits
+- Webhooks: receiving events; checking signatures; repeated events
+- Documentation: OpenAPI; clear examples
+
+## docker | Docker
+why: Docker packs an app with everything it needs, so it runs the same on every computer.
+project: Run a small API and its database together with one command.
+link: Docker: Get started | https://docs.docker.com/get-started/
+- Containers: what they are; difference from virtual machines
+- Images: pulling and running; tags
+- Dockerfile: FROM, COPY, RUN and CMD; order of steps
+- Ports and variables: opening a port; environment variables
+- Volumes: keeping data; sharing files
+- Compose: several services; networks; one command to start
+- Smaller images: slim bases; multi-stage builds; .dockerignore
+- Registries: Docker Hub; pushing an image
+- Safety: not running as root; scanning images
+
+## linux | Linux and the shell
+why: Most servers run Linux, and you control them by typing commands.
+project: Write a shell script that backs up a folder every night.
+link: The Linux Command Line (free book) | https://linuxcommand.org/tlcl.php
+- Moving around: pwd, ls and cd; the folder tree
+- Files: cp, mv and rm; creating and reading files
+- Searching: grep; find; pipes
+- Permissions: read, write and execute; chmod and chown; sudo
+- Processes: ps and top; stopping a process; background jobs
+- Packages: installing and updating software
+- SSH: connecting to a server; keys; copying files
+- Services and logs: systemd; journalctl
+- Shell scripts: variables; loops; exit codes
+- Schedules: cron; checking that a job ran
+
+## networking | Networking
+why: Networking explains how computers find each other and exchange data.
+project: Draw your home network, then follow one web request with traceroute and Wireshark.
+link: Cloudflare Learning Center | https://www.cloudflare.com/learning/
+- Models: OSI and TCP/IP layers; what each layer does
+- IP addresses: IPv4 and IPv6; public and private; subnets
+- TCP and UDP: connections; ports; when each is used
+- DNS: from name to address; record types
+- HTTP and HTTPS: requests; certificates; TLS
+- Routers and switches: local networks; routing; VLANs
+- Firewalls and NAT: allowing and blocking; port forwarding
+- VPNs: tunnels; remote access
+- Load balancers: sharing traffic; health checks
+- Tools: ping, traceroute and dig; Wireshark
+
+## terraform | Infrastructure as code
+why: Instead of clicking in a cloud console, you write files that build the same setup every time.
+project: Create and then delete a small cloud server using only Terraform.
+link: Terraform tutorials | https://developer.hashicorp.com/terraform/tutorials
+- Why code: repeatable setups; reviewing changes
+- Providers and resources: connecting to a cloud; first resource
+- Plan and apply: reading a plan; applying; destroying
+- Variables and outputs: input values; reusing results
+- State: what it stores; remote state; locking
+- Modules: reusing a setup; versions
+- Environments: test and live; keeping them apart
+- Safety: secrets; reviewing before applying

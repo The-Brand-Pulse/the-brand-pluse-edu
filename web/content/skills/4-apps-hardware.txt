@@ -1,0 +1,234 @@
+## mobile-ui | Mobile design basics
+why: Phones have small screens and thumbs, so apps need their own way of thinking.
+project: Sketch five screens of a habit tracker and test them with two friends.
+link: Material Design 3 | https://m3.material.io/
+- Screen sizes: small and large phones; safe areas; rotation
+- Touch: target size; reach of the thumb; gestures
+- Navigation: tabs, stacks and drawers; the back button
+- Platform habits: Android and iPhone differences
+- Text and color: readable sizes; dark mode; contrast
+- Forms: right keyboard; fewer fields; clear errors
+- States: loading, empty, offline and error
+- Accessibility: screen readers; larger text
+
+## react-native | React Native
+why: React Native lets you build Android and iPhone apps with one set of React skills.
+project: Build a habit tracker with three screens.
+link: React Native documentation | https://reactnative.dev/docs/getting-started
+- Setup: Expo; running on your own phone
+- Core components: View, Text, Image and Pressable
+- Styling: StyleSheet; Flexbox on phones
+- Navigation: stack and tabs; passing values
+- Lists: FlatList; pull to refresh
+- State and data: hooks; fetching; loading states
+- Platform code: small differences; platform files
+- Animation: simple movement; keeping it smooth
+- Debugging: logs; dev tools; reading native errors
+- Other paths: Flutter; Kotlin; Swift; when to choose them
+
+## device-features | Phone features
+why: Camera, location and notifications make an app more useful than a website.
+project: Add a photo and a daily reminder to your habit tracker.
+link: Expo SDK reference | https://docs.expo.dev/versions/latest/
+- Permissions: asking at the right moment; handling "no"
+- Camera and gallery: taking and choosing photos; size
+- Location: one time and continuous; battery use
+- Notifications: local reminders; push messages
+- Sensors: movement; vibration
+- Files and sharing: saving; the share menu
+- Links into the app: deep links
+- Background work: limits on Android and iPhone
+
+## app-data | App data and offline use
+why: People open apps in trains and basements, so the app must still work without internet.
+project: Make your app work in flight mode and sync later.
+link: Expo: Store data | https://docs.expo.dev/develop/user-interface/store-data/
+- Local storage: simple values; what fits
+- Local database: SQLite; tables on the phone
+- Secure storage: tokens; private data
+- Remote data: APIs; Firebase or Supabase
+- Sync: saving changes; conflicts
+- Caching: showing old data first; refreshing
+- Login on phones: staying signed in; signing out
+- Privacy: collecting less; deleting an account
+
+## app-release | Releasing an app
+why: An app counts when people can install it, so learn the path to the stores.
+project: Send a test version of your app to five people.
+link: Google Play Console Help | https://support.google.com/googleplay/android-developer
+- Icons and names: icon sizes; splash screen
+- Builds: test and release builds; signing keys
+- Testing: test tracks; TestFlight; real devices
+- Store page: screenshots; description; privacy answers
+- Rules: common reasons for rejection
+- Updates: version numbers; staged release
+- Crashes: crash reports; fixing the most common first
+- Reviews: reading feedback; answering users
+
+## csharp | C# programming
+why: C# is the language used to write game logic in Unity.
+project: Write a number guessing game that runs in the terminal.
+link: Microsoft: Tour of C# | https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/
+- Syntax: statements; blocks; comments
+- Variables and types: int, float, bool and string; var
+- Conditions and loops: if and switch; for, while and foreach
+- Methods: parameters; return values
+- Collections: arrays; lists; dictionaries
+- Classes and objects: fields; constructors; methods
+- Inheritance and interfaces: sharing behaviour; when to avoid it
+- Events: telling other code that something happened
+- Errors: exceptions; null
+- Clean code: names; small methods
+
+## unity | Unity
+why: Unity handles drawing, input and building, so you can focus on the game.
+project: Make a small game where a ball collects coins.
+link: Unity Learn | https://learn.unity.com/
+- Editor: scene, game and inspector; assets
+- Game objects: components; parents and children
+- Scripts: Start and Update; finding other objects
+- Input: keyboard, touch and gamepad
+- Prefabs: reusable objects; creating them while playing
+- Collisions: colliders; triggers
+- User interface: menus; score; pause
+- Scenes: loading levels; saving progress
+- Building: Android, web and desktop builds
+- Other engines: Godot; Unreal; when to choose them
+
+## game-maths | Game maths and physics
+why: Movement, aiming and collisions all come from simple maths.
+project: Make a cannon that hits a moving target.
+link: Red Blob Games | https://www.redblobgames.com/
+- Vectors: position and direction; length; adding
+- Movement: speed; time between frames
+- Angles: sine and cosine; turning towards a target
+- Dot product: is it in front of me?
+- Smooth movement: lerp; easing
+- Physics: gravity; forces; friction
+- Collision shapes: boxes, circles and rays
+- Randomness: fair random; repeatable seeds
+- Path finding: grids; A*
+
+## game-graphics | Game graphics
+why: Light, color and movement set the mood and help players read the game.
+project: Give one plain level two different moods using only light and color.
+link: Unity Manual: Render pipelines | https://docs.unity3d.com/Manual/render-pipelines.html
+- 2D and 3D: sprites; models; cameras
+- Materials: color; textures; shine
+- Light: directional and point lights; shadows; baked light
+- Animation: frames; bones; animation states
+- Particles: smoke, sparks and dust
+- Shaders: what they do; simple effects
+- Models: Blender basics; importing
+- Speed: draw calls; smaller textures; frame rate
+
+## game-audio | Game sound
+why: Sound tells players what happened, often faster than the picture.
+project: Add footsteps, music and one satisfying win sound to your game.
+link: Unity Manual: Audio | https://docs.unity3d.com/Manual/Audio.html
+- Sound types: music; effects; voice
+- Finding sounds: free libraries; checking the licence
+- Recording and editing: trimming; volume; Audacity
+- Playing sounds: sources; listeners; loops
+- Variation: small pitch changes; several clips
+- Mixing: volume groups; making speech clear
+- Space: near and far; left and right
+- Player settings: volume sliders; mute; captions
+
+## game-design | Game design
+why: Good code can still make a boring game. Design decides whether it is fun.
+project: Test your game with five players and change three things they struggled with.
+link: Game Design Concepts (free course) | https://gamedesignconcepts.wordpress.com/
+- Core loop: what the player repeats; why it feels good
+- Goals and rules: clear aim; fair limits
+- Difficulty: learning curve; challenge and rest
+- Levels: teaching without text; surprise
+- Rewards: points; new skills; story
+- Paper prototypes: testing before coding
+- Playtesting: watching quietly; taking notes
+- Small scope: finishing; cutting ideas
+- Portfolio: playable links; short videos
+
+## c | C programming
+why: C is close to the hardware and is still the main language of small devices.
+project: Write a program that stores and searches student records in a file.
+link: Beej's Guide to C | https://beej.us/guide/bgc/
+- Syntax: main; statements; compiling
+- Variables and types: integer sizes; float; char
+- Conditions and loops: if; for; while
+- Functions: parameters; header files
+- Arrays and strings: indexes; ending a string
+- Pointers: addresses; passing by reference
+- Structs: grouping values; arrays of structs
+- Memory: stack and heap; malloc and free; leaks
+- Bits: and, or and shift; flags
+- Tools: gcc; make; debugging with gdb
+
+## electronics | Electronics basics
+why: You must know what flows through a board before you write code for it.
+project: Build a light that switches on when the room gets dark.
+link: Khan Academy: Electrical engineering | https://www.khanacademy.org/science/electrical-engineering
+- Voltage, current and resistance: Ohm's law; power
+- Components: resistors, capacitors, diodes and LEDs
+- Transistors: using one as a switch
+- Circuits: series and parallel; breadboards
+- Measuring: multimeter; finding a fault
+- Digital signals: high and low; pull-up resistors
+- Power: batteries; regulators; safe limits
+- Reading a schematic: symbols; datasheets
+- Soldering: safe use; checking joints
+
+## microcontrollers | Microcontrollers
+why: A microcontroller is a tiny computer that reads inputs and controls things.
+project: Build a traffic light with a button for walkers.
+link: Arduino documentation | https://docs.arduino.cc/
+- Boards: Arduino; ESP32; STM32
+- First program: blinking an LED; uploading
+- Digital pins: reading buttons; switching outputs
+- Analog input: reading a changing voltage
+- PWM: dimming; motor speed
+- Timers: doing things on time without waiting
+- Interrupts: reacting at once; short handlers
+- Memory: flash and RAM; saving settings
+- Sleep: saving battery
+
+## sensors | Sensors and motors
+why: Sensors let a device feel the world, and motors let it act.
+project: Build a small weather station with a display.
+link: Adafruit Learning System | https://learn.adafruit.com/
+- Temperature and humidity: reading; checking accuracy
+- Distance and motion: ultrasonic; infrared
+- Light and sound: simple sensors; thresholds
+- Movement: accelerometer; gyroscope
+- Noisy readings: averaging; calibration
+- Motors: DC, servo and stepper
+- Drivers: why a pin cannot power a motor; relays
+- Displays: small screens; showing values
+
+## protocols | Device communication
+why: Parts of a device must talk to each other, and often to the internet.
+project: Send sensor readings from a board to a web page.
+link: SparkFun tutorials | https://learn.sparkfun.com/tutorials
+- UART: serial messages; speed settings
+- I2C: many devices on two wires; addresses
+- SPI: fast transfer; choosing a device
+- CAN: how car parts talk
+- Bluetooth Low Energy: small data; phones
+- Wi-Fi: connecting; sending HTTP requests
+- MQTT: topics; publishing and subscribing
+- Safe devices: encryption; updates over the air
+- Logic analyser: seeing what is on the wire
+
+## rtos | Real-time systems
+why: Some devices must react on time, every time, such as brakes or medical pumps.
+project: Run three tasks at once on an ESP32 without missing a button press.
+link: FreeRTOS documentation | https://www.freertos.org/Documentation/00-Overview
+- Real time: hard and soft limits; why delay is a fault
+- Tasks: creating; priorities
+- Scheduler: who runs next; starvation
+- Queues: passing data between tasks
+- Semaphores and mutexes: sharing safely; deadlock
+- Timing: periodic tasks; watchdog
+- Embedded Linux: when to use it instead
+- Testing: on the desk; on the device
+- Safety rules: coding standards such as MISRA C

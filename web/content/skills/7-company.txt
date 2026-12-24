@@ -1,0 +1,51 @@
+## industry | How tech companies work
+why: College teaches you to write code. A company also expects you to work with teams, tickets, deadlines and customers.
+project: Pick one app you use. Write one page on who its customers are, how it earns money and which teams keep it running.
+link: GitLab: public company handbook | https://handbook.gitlab.com/
+- Types of company: product companies; service companies; startups; in-house IT teams
+- How money is made: subscriptions; projects; what a paying customer expects
+- Teams and roles: engineering, product, design, QA, data, sales and support; who asks whom
+- Life of a feature: idea; requirement; design; build; test; release; feedback
+- Tickets: reading a ticket; asking what is unclear; updating the status
+- Code review: small changes; explaining your choice; taking comments well
+- Environments: development, staging and production; why you never test on live data
+- Meetings: daily stand-up; planning; review; what to prepare
+- Documents: requirements; design notes; meeting notes; handover
+- Estimates and deadlines: splitting work; saying early that you are late
+- When things break: incidents; who is on call; finding the cause without blaming people
+- Domain knowledge: banking, health, retail and manufacturing; learning the words of the business
+- Data and security rules: customer privacy; access rights; what you may not share
+- Your first 90 days: questions to ask; finding a mentor; early small wins
+
+## leadership | Leadership
+why: Leadership is helping a group finish good work. You can practise it in college before you have a job title.
+project: Lead a college project of three or more people for four weeks and write what you would do differently.
+link: Google re:Work: guides on teams | https://rework.withgoogle.com/
+- Leading yourself: keeping promises; planning your week; admitting mistakes
+- Clear goals: what done looks like; why it matters
+- Sharing work: matching tasks to people; clear owners; not doing everything yourself
+- Listening: one-to-one talks; quiet team members; checking that you understood
+- Feedback: specific and kind; soon after the event; asking for it yourself
+- Decisions: who decides; writing the reason; changing your mind
+- Conflict: facts before opinions; private talks; finding shared goals
+- Motivation: thanks; learning; fair work
+- Running a meeting: agenda; time limit; next steps with names
+- Working with managers and clients: short updates; raising risks early
+- Teaching others: pairing; notes; letting people try
+
+## crm | CRM systems
+why: A CRM keeps every customer, conversation and deal in one place. Sales, support and marketing teams use it all day.
+project: Set up a free CRM for an imaginary coaching class with 20 contacts, a deal pipeline and one report.
+link: Salesforce Trailhead: free lessons | https://trailhead.salesforce.com/
+- The idea: one record for each customer; why spreadsheets stop working
+- Contacts and companies: fields; owners; duplicates
+- Leads and deals: from first contact to payment; pipeline stages
+- Activities: calls, emails and meetings; follow-up tasks
+- Support tickets: priority; status; response time
+- Clean data: required fields; import and export; merging records
+- Reports: deals won; reasons for losing; forecasts
+- Automation: assigning leads; reminders; email sequences
+- Connecting other tools: forms; APIs; webhooks
+- Access and privacy: roles; consent; who can see what
+- Popular tools: Salesforce; HubSpot; Zoho CRM; how to compare them
+- AI in CRM: call summaries; lead scoring; checking the output
