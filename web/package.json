@@ -4,24 +4,38 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:api": "node scripts/ensure-out.mjs && wrangler dev --env local --port 8787",
     "build": "next build",
-    "start": "wrangler dev"
+    "start": "wrangler dev --env local --port 8787",
+    "db:migrate": "wrangler d1 migrations apply DB --env local --local",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "evaluate": "vitest run --config evaluation/vitest.config.mts",
+    "lint": "eslint . --max-warnings 0"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "mammoth": "^1.13.1",
     "next": "16.5.3",
     "pdfjs-dist": "^6.5.438",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "three": "^0.188.0"
+    "three": "^0.188.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/three": "^0.188.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
     "typescript": "^5",
+    "vitest": "^5.1.2",
     "wrangler": "^4.177.0"
   }
 }

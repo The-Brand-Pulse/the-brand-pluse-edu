@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "versions": {
+    "rules": "rules-1.0.0",
+    "scoring": "score-1.0.0"
+  },
+  "resumes": 4,
+  "labelledSkills": 49,
+  "rulesOnly": {
+    "precision": 100,
+    "recall": 85.7,
+    "evidenceKindRight": 100,
+    "requirementStateRight": 100,
+    "projectCountRight": "4 of 4",
+    "extra": [],
+    "missed": [
+      "devops: custom:nagios",
+      "security: custom:naive bayes",
+      "security: custom:snort",
+      "product: custom:wireframes",
+      "product: custom:mixpanel",
+      "mobile: custom:push notifications",
+      "mobile: custom:bloc"
+    ],
+    "jobPosts": [
+      {
+        "id": "devops",
+        "right": 6,
+        "wanted": 8,
+        "extra": []
+      },
+      {
+        "id": "marketing",
+        "right": 3,
+        "wanted": 6,
+        "extra": []
+      }
+    ]
+  }
+}

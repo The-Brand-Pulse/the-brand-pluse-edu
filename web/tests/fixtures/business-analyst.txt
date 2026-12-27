@@ -1,0 +1,26 @@
+Ritika Menon
+Chennai | ritika.menon@example.com | +91 98765 00006
+
+PROFILE
+Business analyst with experience in banking and process improvement.
+
+PROFESSIONAL EXPERIENCE
+Business Analyst, Example Bank Services
+Apr 2022 - Present
+• Gathered business requirements from 6 departments and wrote user stories in Jira
+• Mapped the loan approval process in Visio and cut it from 9 steps to 6
+• Led user acceptance testing for 3 releases with 25 testers
+
+Operations Associate, Sample Finance Ltd
+Jun 2020 - Mar 2022
+• Prepared weekly KPI reports in Excel for the operations team
+
+SKILLS
+Requirements gathering, Stakeholder management, Jira, Excel, SQL, Agile, BPMN
+
+EDUCATION
+MBA, Example Business School, 2020
+B.Com, Sample University, 2018
+
+CERTIFICATIONS
+Certified Business Analysis Professional (CBAP), 2024

@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [4 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1382 >>
+stream
+BT /F1 10 Tf 14 TL 50 790 Td (Dev Rao) Tj T*
+(Hyderabad | dev.rao@example.com | +91 98765 00004 | github.com/dev-rao-example) Tj T*
+() Tj T*
+(TECHNICAL SKILLS) Tj T*
+(Python, PyTorch, scikit-learn, FastAPI, Docker, AWS, SQL, MLflow) Tj T*
+() Tj T*
+(EXPERIENCE) Tj T*
+(Machine Learning Engineer, Example AI Labs) Tj T*
+(Aug 2023 - Present) Tj T*
+(• Trained a text classification model in PyTorch that routes 5,000 support tickets a day with 91% accuracy) Tj T*
+(• Deployed the model with FastAPI and Docker on AWS) Tj T*
+(• Automated retraining with MLflow and GitHub Actions) Tj T*
+() Tj T*
+(PROJECTS) Tj T*
+(Crop Disease Detection) Tj T*
+(• Built an image classification model to help farmers identify 14 leaf diseases) Tj T*
+(• Fine-tuned a pretrained network on 20,000 images using PyTorch) Tj T*
+(• Reached an F1 score of 0.88 on a held-out test set) Tj T*
+() Tj T*
+(Document Question Answering) Tj T*
+(• Implemented retrieval-augmented generation over 600 PDF pages with LangChain and FAISS) Tj T*
+(• Compared 3 chunk sizes and measured answer quality on 50 questions) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(M.Tech in Artificial Intelligence, Example Institute of Science, 2023) Tj T*
+(B.Tech in Computer Science, Sample College of Engineering, 2021) Tj T*
+() Tj T*
+(PUBLICATIONS) Tj T*
+(Leaf disease detection on low-cost phones, Example Student Conference, 2023) Tj T*
+() Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000338 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1772
+%%EOF

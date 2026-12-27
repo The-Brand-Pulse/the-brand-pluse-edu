@@ -12,7 +12,7 @@
 | Contact | Email links | No form or server yet |
 | Hosting | Cloudflare Workers, as plain files | The free plan has unlimited page visits, and merging into `main` updates the site. See `CONTRIBUTING.md` |
 
-There is no database, login, payment or tracking today.
+The live website has no database, login, payment or tracking today. Resume Intelligence has a Worker API, a D1 database, private R2 files and access codes. They are built and run on your computer, and they stay off on the live website until somebody connects them.
 
 ## 3D objects
 
@@ -43,6 +43,7 @@ The train, coaches and stations are built from the same code shapes as the role 
 ## Free tools
 
 - **Resume check:** PDF.js reads the PDF inside the browser. Our own code then looks for contact details, headings, numbers and skill words. Nothing is uploaded, and there is no AI cost.
+- **Resume Intelligence:** a separate, larger tool with its own guide: [docs/resume-intelligence.md](docs/resume-intelligence.md).
 - **Roadmap maker:** simple date maths on the same roadmap content. The browser's print window saves it as a PDF.
 
 ## Planned for later (not built)
