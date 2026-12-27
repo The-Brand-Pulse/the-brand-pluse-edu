@@ -1,10 +1,44 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Must be the same as the project name in the Cloudflare dashboard
+  // The live website. Must be the same as the project name in the Cloudflare dashboard.
+  // It has no database, so /api answers "not switched on" and nothing about Resume Intelligence is linked.
+  // To switch it on, follow docs/resume-intelligence.md and deploy with "--env production".
   "name": "brandpulse-edu",
+  "main": "./worker/index.ts",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./out",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "env": {
+    // Your computer only: "npm start" and "npm run dev:api". The database and files are kept in .wrangler, nothing goes to Cloudflare.
+    "local": {
+      "name": "brandpulse-edu-local",
+      "vars": {
+        "OPEN_SIGNUP": "true", "RETENTION_DAYS": "90", "ALLOWED_ORIGINS": "http://localhost:3000,http://127.0.0.1:3000",
+        "AI_PROVIDER": "ollama", "OLLAMA_URL": "http://localhost:11434", "OLLAMA_MODEL": "qwen3:4b", "OLLAMA_TIMEOUT_SECONDS": "180"
+      },
+      "d1_databases": [{ "binding": "DB", "database_name": "brandpulse-resume-local", "database_id": "local", "migrations_dir": "migrations" }],
+      "r2_buckets": [{ "binding": "FILES", "bucket_name": "brandpulse-resumes-local" }],
+      "ratelimits": [{ "name": "LIMIT_SIGN_IN", "namespace_id": "3001", "simple": { "limit": 60, "period": 60 } }, { "name": "LIMIT_WRITE", "namespace_id": "3002", "simple": { "limit": 300, "period": 60 } }]
+    },
+    // AI_PROVIDER must stay "none" on Cloudflare: Ollama runs only on your own computer.
+    "staging": {
+      "name": "brandpulse-edu-staging",
+      "vars": { "OPEN_SIGNUP": "false", "RETENTION_DAYS": "30", "AI_PROVIDER": "none" },
+      "d1_databases": [{ "binding": "DB", "database_name": "brandpulse-resume-staging", "database_id": "PASTE-THE-STAGING-DATABASE-ID", "migrations_dir": "migrations" }],
+      "r2_buckets": [{ "binding": "FILES", "bucket_name": "brandpulse-resumes-staging" }],
+      "ratelimits": [{ "name": "LIMIT_SIGN_IN", "namespace_id": "2001", "simple": { "limit": 10, "period": 60 } }, { "name": "LIMIT_WRITE", "namespace_id": "2002", "simple": { "limit": 60, "period": 60 } }],
+      "triggers": { "crons": ["30 20 * * *"] }
+    },
+    "production": {
+      "name": "brandpulse-edu",
+      "vars": { "OPEN_SIGNUP": "false", "RETENTION_DAYS": "90", "AI_PROVIDER": "none" },
+      "d1_databases": [{ "binding": "DB", "database_name": "brandpulse-resume-production", "database_id": "PASTE-THE-PRODUCTION-DATABASE-ID", "migrations_dir": "migrations" }],
+      "r2_buckets": [{ "binding": "FILES", "bucket_name": "brandpulse-resumes-production" }],
+      "ratelimits": [{ "name": "LIMIT_SIGN_IN", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }, { "name": "LIMIT_WRITE", "namespace_id": "1002", "simple": { "limit": 60, "period": 60 } }],
+      "triggers": { "crons": ["30 20 * * *"] }
+    }
   }
 }

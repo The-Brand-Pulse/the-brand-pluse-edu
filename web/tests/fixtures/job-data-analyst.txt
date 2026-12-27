@@ -1,0 +1,19 @@
+Data Analyst (Fresher)
+
+About the company
+We help small shops understand their sales. We use Snowflake.
+
+Responsibilities:
+- Clean and analyse sales data every week
+- Build dashboards for the store teams
+
+Requirements:
+- 0-1 years of experience
+- Strong SQL and Excel skills
+- Power BI or Tableau
+- Good understanding of statistics
+- Bachelor's degree in Statistics, Computer Science or a related field
+
+Good to have:
+- Python with Pandas
+- Exposure to Airflow

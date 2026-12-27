@@ -1,0 +1,22 @@
+Kabir Singh
+Delhi | kabir.singh@example.com | +91 98765 00005
+
+SKILLS
+TypeScript, React, Next.js, Node.js, PostgreSQL, Tailwind CSS, Git, Jest
+
+INTERNSHIP
+Frontend Developer Intern | Example Studio | May 2024 - Jul 2024
+• Developed 14 reusable React components in TypeScript
+• Improved the Lighthouse accessibility score of the site from 71 to 96
+
+PROJECTS
+Hostel Expense Splitter | Next.js, PostgreSQL
+• Built a web app so that roommates can split shared costs
+• Implemented login with JWT and role-based access
+• Deployed on Vercel and used by 60 students
+Code Snippet Manager | Node.js, Express, MongoDB
+• Created REST endpoints to save and search code snippets
+• Wrote 40 unit tests with Jest
+
+EDUCATION
+BCA, Sample College of Computer Applications, 2025

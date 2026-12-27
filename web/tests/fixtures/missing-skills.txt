@@ -1,0 +1,21 @@
+Farhan Ali
+Lucknow | farhan.ali@example.com | +91 98765 00008
+
+SUMMARY
+Graphic designer moving into web development. Currently learning React and familiar with SQL.
+
+EXPERIENCE
+Graphic Designer | Example Print House | Jan 2022 - Dec 2024
+• Designed 150 posters and brochures for local shops
+• Prepared print files and checked colours with the press team
+
+SKILLS
+Figma, HTML, CSS, Angular
+
+PROJECTS
+Portfolio Website
+• Built a responsive portfolio page with HTML and CSS to show 20 design samples
+• Published it on GitHub Pages
+
+EDUCATION
+Diploma in Graphic Design, Example Polytechnic, 2021

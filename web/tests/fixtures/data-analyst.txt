@@ -1,0 +1,27 @@
+Sana Shaikh
+Mumbai | sana.shaikh@example.com | 98765 00003
+
+SUMMARY
+Data analyst who turns sales and customer data into reports that teams use.
+
+EXPERIENCE
+Data Analyst Intern - Example Retail Ltd
+Jan 2025 - Jun 2025
+• Cleaned 12,000 rows of sales data in Excel and Python (pandas)
+• Built a Power BI dashboard that 8 store managers check every week
+• Wrote SQL queries to find products that were often out of stock
+
+PROJECTS
+Customer Churn Analysis
+• Analysed 7,043 customer records in Python to find why customers leave
+• Used hypothesis testing to compare monthly and yearly plans
+• Found that new customers on monthly plans leave 3x more often
+
+Food Delivery Report
+• Prepared a report on delivery times with Excel pivot tables
+
+SKILLS
+SQL, Excel, Power BI, Python, Pandas, Statistics, Tableau
+
+EDUCATION
+B.Sc. Statistics, Sample University, 2024

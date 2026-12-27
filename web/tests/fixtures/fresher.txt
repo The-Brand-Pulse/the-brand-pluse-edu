@@ -1,0 +1,33 @@
+Meera Kulkarni
+Pune, Maharashtra | meera.kulkarni@example.com | +91 98765 00001
+github.com/meera-example | linkedin.com/in/meera-example
+
+OBJECTIVE
+Final-year computer engineering student looking for a first role as a software developer.
+
+EDUCATION
+B.E. Computer Engineering | 2022 - 2026
+Example College of Engineering, Pune
+CGPA 8.1
+
+HSC (12th), Example Junior College, 2022
+81%
+
+SKILLS
+Python, JavaScript, HTML, CSS, React, MySQL, Git
+
+PROJECTS
+Library Seat Booking
+• Built a web app with React and Flask to help students book library seats
+• Designed the MySQL schema for 3 tables and wrote the booking queries
+• Tested it with 42 students for two weeks and fixed 9 bugs they reported
+
+Weather Dashboard
+• Created a page in JavaScript that shows the weather for 5 cities
+• Used a public REST API for the data
+
+CERTIFICATIONS
+Python for Everybody, Coursera, 2024
+
+EXTRACURRICULAR ACTIVITIES
+Coordinator of the college coding club

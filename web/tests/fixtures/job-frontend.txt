@@ -1,0 +1,11 @@
+Junior Frontend Developer
+
+Required skills
+JavaScript, React, HTML, CSS, Git
+
+Nice to have
+TypeScript
+Accessibility
+Experience in EdTech is a plus
+
+Education: Bachelor's degree or Diploma

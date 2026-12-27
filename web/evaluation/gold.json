@@ -1,0 +1,37 @@
+{
+  "note": "Invented resumes with labels written by hand before the first run. D = shown in use, E = only listed, U = weak claim. Skills that are only implied are not labelled, so a guess never counts as found.",
+  "resumes": [
+    {
+      "id": "devops",
+      "text": "NIKHIL JOSHI\nnikhil.joshi@example.com | +91 98765 00011 | Pune\n\nAbout Me\nCloud support engineer moving into DevOps.\n\nWork History\nCloud Support Associate, Example Hosting Co (Jun 2023 - Present)\n- Resolve about 25 Linux server tickets a week\n- Wrote Bash scripts that clean old log files every night\n- Moved 6 client websites to AWS\n\nProjects\nPipeline for a Flask app\n- Set up Jenkins to test and ship a Flask app in Docker containers\n- Described the servers in Terraform\nHome monitoring board\n- Grafana charts for a Raspberry Pi, with data from Prometheus\n\nSkills\nAWS, Docker, Terraform, Jenkins, Ansible, Git, Python, Nagios\nFamiliar with Kubernetes\n\nEducation\nB.Sc. IT, Sample College, 2023",
+      "skills": { "linux": "D", "bash": "D", "aws": "D", "jenkins": "D", "docker": "D", "flask": "D", "terraform": "D", "grafana": "D", "prometheus": "D", "ansible": "E", "git": "E", "python": "E", "nagios": "E", "kubernetes": "U" },
+      "projects": 2,
+      "job": { "linux": "demonstrated", "terraform": "demonstrated", "ansible": "listed", "kubernetes": "unverified", "azure": "related", "splunk": "absent" }
+    },
+    {
+      "id": "security",
+      "text": "Leena Thomas\nKochi, Kerala\nleena.thomas@example.com\n9876500012\n\nCAREER OBJECTIVE\nTo work in a security operations team.\n\nINTERNSHIPS\nSecurity Intern | Sample Cyber Labs | Dec 2025 to Feb 2026\n* Scanned 40 test machines with Nmap and wrote up the open ports\n* Watched alerts in Splunk and passed 15 of them to the senior team\n* Studied captured traffic with Wireshark\n\nACADEMIC PROJECTS\nPhishing mail finder\n* Trained a naive Bayes classifier in Python with scikit-learn on 5,000 mails\n* It caught 93% of the phishing mails in the test set\nSecure notes app\n* Java app that keeps notes with AES encryption\n\nTECHNICAL SKILLS\nNmap, Wireshark, Burp Suite, Metasploit, Python, Java, Linux, Snort\n\nEDUCATION\nB.Tech Computer Science, Example Engineering College, 2026\n\nCERTIFICATIONS\nCEH, 2025",
+      "skills": { "nmap": "D", "splunk": "D", "wireshark": "D", "python": "D", "scikit-learn": "D", "java": "D", "cryptography": "D", "naive bayes": "D", "burp-suite": "E", "metasploit": "E", "linux": "E", "snort": "E" },
+      "projects": 2,
+      "job": { "splunk": "demonstrated", "nmap": "demonstrated", "metasploit": "listed", "siem": "related", "owasp": "absent", "linux": "listed" }
+    },
+    {
+      "id": "product",
+      "text": "Omar Farooq\nomar.farooq@example.com | Bengaluru | linkedin.com/in/omar-example\n\nPROFILE\nAssociate product manager with two years in an ed-tech start-up.\n\nEXPERIENCE\nAssociate Product Manager\nExample Learning App\nApril 2024 - Present\n• Spoke to 30 teachers and wrote user stories for a homework feature\n• Ran an A/B test on the sign-up page with 4,000 visitors; sign-ups rose from 11% to 14%\n• Drew wireframes in Figma and planned each sprint in Jira with 5 developers\n\nPROJECTS\nFeature usage tracker\n• Queried event tables in SQL and showed weekly usage in Looker Studio\n\nSKILLS\nProduct roadmap, Agile, Mixpanel, SQL, Figma, Jira, Excel, Stakeholder management\n\nEDUCATION\nMBA, Sample School of Management, 2024\nB.E. Mechanical, Example College, 2021",
+      "skills": { "user-stories": "D", "ab-testing": "D", "figma": "D", "jira": "D", "sql": "D", "looker": "D", "wireframes": "D", "product-management": "E", "agile": "E", "mixpanel": "E", "excel": "E", "stakeholder-management": "E" },
+      "projects": 1,
+      "job": { "sql": "demonstrated", "ab-testing": "demonstrated", "stakeholder-management": "listed", "tableau": "related", "python": "absent", "agile": "listed" }
+    },
+    {
+      "id": "mobile",
+      "text": "Priya Nambiar\npriya.nambiar@example.com  |  98765 00013\n\nTECH STACK\nFlutter, Dart, Kotlin, Firebase, REST APIs, Git, BLoC\n\nPROJECT WORK\nBus Timing App : Flutter, Firebase\nWorked on an app that shows college bus timings.\nAdded push notifications for late buses. Around 200 students installed it.\nExpense Diary : Kotlin, SQLite\nResponsible for the offline storage of an Android app.\n\nEDUCATIONAL QUALIFICATION\nB.Tech (IT), Example Institute, 2026 - 8.4 CGPA\nHSC, Sample Junior College, 2022\n\nACHIEVEMENTS\nBuilt a chat app in React Native at a 24-hour hackathon and won second prize\n\nHOBBIES\nChess, trekking",
+      "skills": { "flutter": "D", "firebase": "D", "kotlin": "D", "sqlite": "D", "android": "D", "react-native": "D", "push notifications": "D", "dart": "E", "rest-api": "E", "git": "E", "bloc": "E" },
+      "projects": 2,
+      "job": { "flutter": "demonstrated", "sqlite": "demonstrated", "dart": "listed", "ios": "related", "rest-api": "listed", "graphql": "absent" }
+    }
+  ],
+  "posts": [
+    { "id": "devops", "text": "DevOps Engineer\nYou must have hands-on experience with AWS and Docker.\n2 to 4 years of experience\nKnowledge of Jenkins or GitHub Actions\nStrong Linux fundamentals\nExperience with Zabbix\nGood to have: Kubernetes, Helm", "required": ["aws", "docker", "jenkins", "github-actions", "linux", "zabbix"], "preferred": ["kubernetes", "helm"] },
+    { "id": "marketing", "text": "Marketing Analyst Intern\nWhat we are looking for:\n- Comfortable with Excel and Google Sheets\n- Basic SQL\n- Google Analytics\nNice to have:\n- Tableau\n- SEO knowledge", "required": ["excel", "google sheets", "sql", "google analytics"], "preferred": ["tableau", "seo"] }
+  ]
+}

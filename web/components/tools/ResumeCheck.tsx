@@ -2,7 +2,8 @@
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { find, keywords } from '@/content/keywords';
-import { checkResume, readPdf, type Check } from '@/lib/resume';
+import { readPdf } from '@/lib/read-file';
+import { checkResume, type Check } from '@/lib/resume';
 
 type RoleItem = { slug: string; name: string; skills: { slug: string; name: string }[] };
 type Word = { name: string; skill: string };

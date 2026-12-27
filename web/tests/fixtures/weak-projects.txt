@@ -1,0 +1,22 @@
+Tanvi Deshmukh
+Nagpur | tanvi.deshmukh@example.com | +91 98765 00007
+
+CAREER OBJECTIVE
+Hardworking and quick learner looking for an opportunity to grow.
+
+EDUCATION
+B.Sc. Computer Science, Example College, 2025
+
+TECHNICAL SKILLS
+Python, Machine Learning, Java, SQL, Docker, AWS, TensorFlow, Kubernetes
+
+PROJECTS
+Machine learning project
+• Worked on machine learning project
+Website
+• Responsible for website
+• Helped with testing
+
+HOBBIES
+Reading, travelling, cricket and music
+Currently learning Kubernetes
