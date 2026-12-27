@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "versions": {
+    "rules": "rules-1.0.0",
+    "scoring": "score-1.0.0",
+    "model": "qwen3:4b",
+    "prompts": "prompts-1.0.1"
+  },
+  "resumes": 4,
+  "labelledSkills": 49,
+  "rulesOnly": {
+    "precision": 100,
+    "recall": 85.7,
+    "evidenceKindRight": 100,
+    "requirementStateRight": 100,
+    "projectCountRight": "4 of 4",
+    "extra": [],
+    "missed": [
+      "devops: custom:nagios",
+      "security: custom:naive bayes",
+      "security: custom:snort",
+      "product: custom:wireframes",
+      "product: custom:mixpanel",
+      "mobile: custom:push notifications",
+      "mobile: custom:bloc"
+    ],
+    "jobPosts": [
+      {
+        "id": "devops",
+        "right": 6,
+        "wanted": 8,
+        "extra": []
+      },
+      {
+        "id": "marketing",
+        "right": 3,
+        "wanted": 6,
+        "extra": []
+      }
+    ]
+  },
+  "rulesAndModel": {
+    "precision": 100,
+    "recall": 93.9,
+    "evidenceKindRight": 100,
+    "requirementStateRight": 100,
+    "projectCountRight": "4 of 4",
+    "extra": [],
+    "missed": [
+      "security: custom:naive bayes",
+      "product: custom:wireframes",
+      "mobile: custom:push notifications"
+    ],
+    "jobPosts": [
+      {
+        "id": "devops",
+        "right": 7,
+        "wanted": 8,
+        "extra": []
+      },
+      {
+        "id": "marketing",
+        "right": 5,
+        "wanted": 6,
+        "extra": [
+          "custom:basic sql",
+          "custom:seo knowledge"
+        ]
+      }
+    ],
+    "validAnswers": 100,
+    "answersThatNeededASecondTry": 0,
+    "calls": 20,
+    "sameRatingWhenAskedAgain": 100,
+    "rewrittenLines": {
+      "offered": 5,
+      "passedTheFactCheck": 5
+    },
+    "medianSeconds": {
+      "skills": 54.7,
+      "project": 24.6,
+      "bullets": 18.8,
+      "job": 12.6
+    }
+  }
+}

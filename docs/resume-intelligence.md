@@ -222,14 +222,16 @@ Unit tests cover the rules, scoring, evidence, prompt attacks and AI answers. In
 
 The evaluation uses four more invented resumes and two job posts that the rules were not written for, with 49 skills labelled by hand:
 
-| Measure | Rules only |
-|---|---|
-| Skills found that are right (precision) | 100% |
-| Labelled skills that were found (recall) | 85.7% |
-| Kind of evidence is right | 100% |
-| Job requirement state is right | 100% |
-| Number of projects is right | 4 of 4 |
-| Requirements found in the two job posts | 6 of 8, and 3 of 6 |
+| Measure | Rules only | Rules and Qwen3 4B |
+|---|---|---|
+| Skills found that are right (precision) | 100% | 100% |
+| Labelled skills that were found (recall) | 85.7% | 93.9% |
+| Kind of evidence is right | 100% | 100% |
+| Job requirement state is right | 100% | 100% |
+| Number of projects is right | 4 of 4 | 4 of 4 |
+| Requirements found in the two job posts | 6 of 8, and 3 of 6 | 7 of 8, and 5 of 6, plus 2 badly worded extras |
+
+The model gave 20 valid answers in 20 calls. Asked again about the same projects, it gave the same ratings. All 5 rewritten lines passed the fact check. On a computer without a graphics card, reading the skills took about 55 seconds and each project about 25 seconds. The results are in `web/evaluation/results`.
 
 This set is small, and the same author wrote the resumes, the labels and the rules. It finds regressions. It does **not** prove accuracy on real resumes. For that, collect real resumes with written consent, let two people label them, and compare.
 
